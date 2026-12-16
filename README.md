@@ -1,10 +1,8 @@
 # FRACTIONATE: Refinery Operations
 
-![Platform](https://img.shields.io/badge/Platform-Windows%20(Win32)-0078D6?style=flat-square&logo=windows)
-![Language](https://img.shields.io/badge/Language-Free%20Pascal%20(Lazarus)-1E3A8A?style=flat-square)
-![Renderer](https://img.shields.io/badge/Renderer-BGRABitmap%2030%20FPS-0EA5E9?style=flat-square)
-![Audio](https://img.shields.io/badge/Audio-BASS%202.4-10B981?style=flat-square)
-![Database](https://img.shields.io/badge/Persistence-SQLite3-6366F1?style=flat-square)
+![Lazarus Supported](https://img.shields.io/badge/Lazarus-Supported-blue.svg)
+![FPC Supported](https://img.shields.io/badge/FPC-Supported-yellow.svg)
+![BGRABitmap](https://img.shields.io/badge/Dependency-BGRABitmap-brightgreen.svg)
 
 **FRACTIONATE: Refinery Operations** is a real-time SCADA process control and refinery management simulation built natively for Windows. Step into the control room of an Atmospheric Distillation Unit (ADU), balance complex thermodynamics under tight economic contracts, and keep a 16-unit hydrocarbon plant from spiraling into a catastrophic overpressure event.
 
