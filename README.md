@@ -33,9 +33,6 @@
 | **Persistence** | `SQLite3` (`sqlite3.dll`) for transactional QuickSave, AutoSave, and career high-score tracking |
 | **Configuration** | Data-driven JSON specs (`units_spec.json`, `refinery_layout.json`, `contracts_mvp.json`, `random_events.json`) & `settings.ini` |
 
----
-
----
 
 
 ## Building from Source
@@ -54,7 +51,6 @@
 2. Select the desired build mode (`Release_Win32` or `Debug`).
 3. Press **`Ctrl + F9`** to compile, or **`F9`** to build and run.
 4. Ensure the `bin/asset/config/` folder contains all four JSON files and `settings.ini`.
-
 
 
 ## Configuration
