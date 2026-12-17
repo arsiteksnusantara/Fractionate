@@ -35,20 +35,6 @@
 
 ---
 
-## Controls & Keyboard Shortcuts
-
-| Input / Shortcut | Action |
-| :--- | :--- |
-| **Left Click (P&ID Unit)** | Select unit to inspect telemetry and controls |
-| **`Tab`** | Cycle through refinery units |
-| **`Space`** | Pause / Resume simulation |
-| **`1` / `2` / `4`** | Set simulation speed (1x / 2x / 4x) |
-| **`N` / `T` / `P`** | Switch P&ID overlay: Normal / Thermal / Pressure |
-| **`M`** | Toggle Audio Mute / SFX |
-| **`F3`** | Toggle Performance HUD overlay |
-| **`F5` / `F9`** | QuickSave / QuickLoad |
-| **Hold `ESD` (1.5s)** | Trigger Emergency Shutdown (ESD) |
-
 ---
 
 
