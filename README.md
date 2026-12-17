@@ -8,7 +8,7 @@
 
 <img width="955" height="506" alt="image" src="https://github.com/user-attachments/assets/794a54f2-1518-44e6-ab26-753f89b9a9d1" />
 
----
+
 
 ## Key Features
 
@@ -19,7 +19,7 @@
 * **Contracts, Economy & HSE Compliance:** Fulfill multi-stage supply contracts under strict quality and deadline requirements while balancing operating costs, maintenance budgets, and Health, Safety & Environment (HSE) regulatory scores.
 * **Live Telemetry & Diagnostic Overlays:** Switch between **Normal**, **Thermal**, and **Pressure** P&ID overlays, inspect real-time temperature/pressure/flow trend charts, and trace anomalies through a filterable Event Log.
 
----
+
 
 ## Architecture & Tech Stack
 
@@ -55,7 +55,7 @@
 3. Press **`Ctrl + F9`** to compile, or **`F9`** to build and run.
 4. Ensure the `bin/asset/config/` folder contains all four JSON files and `settings.ini`.
 
----
+
 
 ## Configuration
 
@@ -65,7 +65,7 @@ Runtime behavior can be customized in `bin/asset/config/settings.ini`:
 * **`[Audio]`**: Master, ambient, SFX, and alarm volume levels.
 * **`[Gameplay]`**: Difficulty preset, random events toggle, ESD hold duration (`1500ms`), and real-time autosave interval.
 
----
+
 
 ## License
 
