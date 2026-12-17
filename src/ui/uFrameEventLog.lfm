@@ -1,0 +1,16 @@
+object FrameEventLog: TFrameEventLog
+  Left = 0
+  Height = 178
+  Top = 0
+  Width = 380
+  Align = alRight
+  BevelOuter = bvNone
+  Color = 2366228
+  Constraints.MinHeight = 110
+  Constraints.MinWidth = 240
+  DoubleBuffered = True
+  ParentBackground = False
+  ParentColor = False
+  ParentDoubleBuffered = False
+  TabOrder = 0
+end

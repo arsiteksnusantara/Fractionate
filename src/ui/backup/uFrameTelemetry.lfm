@@ -1,0 +1,20 @@
+object FrameTelemetry: TFrameTelemetry
+  Left = 0
+  Height = 178
+  Top = 0
+  Width = 1058
+  Align = alBottom
+  BevelInner = bvNone
+  BevelOuter = bvNone
+  Caption = ''
+  ClientHeight = 178
+  ClientWidth = 1058
+  Color = 2366228
+  Constraints.MinHeight = 128
+  DoubleBuffered = True
+  ParentBackground = False
+  ParentColor = False
+  ParentDoubleBuffered = False
+  TabOrder = 0
+end
+

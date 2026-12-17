@@ -1,0 +1,14 @@
+object FrameHeader: TFrameHeader
+  Left = 0
+  Height = 58
+  Top = 0
+  Width = 1366
+  Align = alTop
+  BevelOuter = bvNone
+  Color = 2366228
+  DoubleBuffered = True
+  ParentBackground = False
+  ParentColor = False
+  ParentDoubleBuffered = False
+  TabOrder = 0
+end

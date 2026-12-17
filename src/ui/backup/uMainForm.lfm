@@ -1,0 +1,47 @@
+object MainForm: TMainForm
+  Left = 100
+  Height = 768
+  Top = 80
+  Width = 1366
+  Caption = 'FRACTIONATE — Refinery Control SCADA'
+  Color = 1643021
+  Constraints.MinHeight = 640
+  Constraints.MinWidth = 1024
+  DoubleBuffered = True
+  KeyPreview = True
+  Menu = MainMenu1
+  ParentDoubleBuffered = False
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  Scaled = False
+  OnCloseQuery = FormCloseQuery
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  OnShow = FormShow
+  object MainMenu1: TMainMenu
+    Left = 439
+    Top = 411
+    object MenuItem1: TMenuItem
+      Caption = 'Application'
+      object mnTerminate: TMenuItem
+        Caption = 'Exit'
+      end
+    end
+    object MenuItem2: TMenuItem
+      Caption = 'Help'
+      object MenuItem3: TMenuItem
+        Caption = 'Tutorial ID'
+      end
+      object mnHelp: TMenuItem
+        Caption = 'Tutorial EN'
+      end
+      object Separator1: TMenuItem
+        Caption = '-'
+      end
+      object mnAbout: TMenuItem
+        Caption = 'About Me'
+      end
+    end
+  end
+end

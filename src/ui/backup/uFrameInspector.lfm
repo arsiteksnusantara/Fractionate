@@ -1,0 +1,15 @@
+object FrameInspector: TFrameInspector
+  Left = 0
+  Height = 710
+  Top = 0
+  Width = 308
+  Align = alRight
+  BevelOuter = bvNone
+  Color = 2366228
+  Constraints.MinWidth = 250
+  DoubleBuffered = True
+  ParentBackground = False
+  ParentColor = False
+  ParentDoubleBuffered = False
+  TabOrder = 0
+end
