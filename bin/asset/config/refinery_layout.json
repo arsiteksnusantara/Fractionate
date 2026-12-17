@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "canvas": {
+    "virtual_width": 1000,
+    "virtual_height": 520,
+    "grid_size": 20
+  },
+  "nodes": [
+    { "id": "T-101",   "x": 45,  "y": 210, "w": 80, "h": 110, "label_offset_y": 14 },
+    { "id": "E-101",   "x": 195, "y": 260, "w": 64, "h": 44,  "label_offset_y": 14 },
+    { "id": "F-101",   "x": 300, "y": 205, "w": 58, "h": 110, "label_offset_y": 14 },
+    { "id": "ADU-101", "x": 420, "y": 125, "w": 72, "h": 275, "label_offset_y": 14 },
+    { "id": "C-101",   "x": 540, "y": 72,  "w": 76, "h": 42,  "label_offset_y": -18 },
+    { "id": "FL-01",   "x": 680, "y": 40,  "w": 32, "h": 88,  "label_offset_y": -10 },
+    { "id": "V-101",   "x": 625, "y": 132, "w": 28, "h": 24,  "label_offset_y": 12 },
+    { "id": "P-101A",  "x": 665, "y": 210, "w": 36, "h": 30,  "label_offset_y": 12 },
+    { "id": "P-102",   "x": 665, "y": 285, "w": 36, "h": 30,  "label_offset_y": 12 },
+    { "id": "V-103",   "x": 665, "y": 360, "w": 28, "h": 24,  "label_offset_y": 12 },
+    { "id": "P-103",   "x": 665, "y": 435, "w": 36, "h": 30,  "label_offset_y": 12 },
+    { "id": "T-201",   "x": 795, "y": 112, "w": 66, "h": 54,  "label_offset_y": 0 },
+    { "id": "T-202",   "x": 795, "y": 192, "w": 66, "h": 54,  "label_offset_y": 0 },
+    { "id": "T-203",   "x": 795, "y": 272, "w": 66, "h": 54,  "label_offset_y": 0 },
+    { "id": "T-204",   "x": 795, "y": 352, "w": 66, "h": 54,  "label_offset_y": 0 },
+    { "id": "T-205",   "x": 795, "y": 432, "w": 66, "h": 54,  "label_offset_y": 0 }
+  ],
+  "pipes": [
+    {
+      "id": "PIPE-01",
+      "from_unit": "T-101",
+      "to_unit": "E-101",
+      "product": "CRUDE_OIL",
+      "points": [[125, 282], [195, 282]]
+    },
+    {
+      "id": "PIPE-02",
+      "from_unit": "E-101",
+      "to_unit": "F-101",
+      "product": "CRUDE_OIL",
+      "points": [[259, 282], [300, 282]]
+    },
+    {
+      "id": "PIPE-03",
+      "from_unit": "F-101",
+      "to_unit": "ADU-101",
+      "product": "CRUDE_OIL",
+      "points": [[358, 282], [420, 282]]
+    },
+    {
+      "id": "PIPE-04",
+      "from_unit": "ADU-101",
+      "to_unit": "C-101",
+      "product": "LPG",
+      "points": [[456, 125], [456, 93], [540, 93]]
+    },
+    {
+      "id": "PIPE-05",
+      "from_unit": "C-101",
+      "to_unit": "FL-01",
+      "product": "FLARE_GAS",
+      "points": [[616, 93], [680, 93]]
+    },
+    {
+      "id": "PIPE-06",
+      "from_unit": "C-101",
+      "to_unit": "V-101",
+      "product": "LPG",
+      "points": [[578, 114], [578, 144], [625, 144]]
+    },
+    {
+      "id": "PIPE-07",
+      "from_unit": "V-101",
+      "to_unit": "T-201",
+      "product": "LPG",
+      "points": [[653, 144], [795, 144]]
+    },
+    {
+      "id": "PIPE-08",
+      "from_unit": "ADU-101",
+      "to_unit": "P-101A",
+      "product": "NAPHTHA",
+      "points": [[492, 225], [665, 225]]
+    },
+    {
+      "id": "PIPE-09",
+      "from_unit": "P-101A",
+      "to_unit": "T-202",
+      "product": "NAPHTHA",
+      "points": [[701, 225], [795, 225]]
+    },
+    {
+      "id": "PIPE-10",
+      "from_unit": "ADU-101",
+      "to_unit": "P-102",
+      "product": "AVTUR",
+      "points": [[492, 300], [665, 300]]
+    },
+    {
+      "id": "PIPE-11",
+      "from_unit": "P-102",
+      "to_unit": "T-203",
+      "product": "AVTUR",
+      "points": [[701, 300], [795, 300]]
+    },
+    {
+      "id": "PIPE-12",
+      "from_unit": "ADU-101",
+      "to_unit": "V-103",
+      "product": "DIESEL",
+      "points": [[492, 372], [665, 372]]
+    },
+    {
+      "id": "PIPE-13",
+      "from_unit": "V-103",
+      "to_unit": "T-204",
+      "product": "DIESEL",
+      "points": [[693, 372], [795, 372]]
+    },
+    {
+      "id": "PIPE-14",
+      "from_unit": "ADU-101",
+      "to_unit": "P-103",
+      "product": "RESIDUE",
+      "points": [[456, 400], [456, 450], [665, 450]]
+    },
+    {
+      "id": "PIPE-15",
+      "from_unit": "P-103",
+      "to_unit": "T-205",
+      "product": "RESIDUE",
+      "points": [[701, 450], [795, 450]]
+    }
+  ]
+}
+

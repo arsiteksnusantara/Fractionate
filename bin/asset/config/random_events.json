@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "events": [
+    {
+      "id": 1,
+      "code": "EVT_HEX_FOULING",
+      "name": "Heat Exchanger Fouling",
+      "severity": "WARNING",
+      "target_units": ["E-101"],
+      "base_probability_per_hr": 0.035,
+      "health_trigger_below_pct": 85.0,
+      "duration_hours_min": 6.0,
+      "duration_hours_max": 18.0,
+      "can_chain_to": ["EVT_FURNACE_COKING"],
+      "log_message": "[ALERT] E-101 Pre-Heater thermal efficiency dropping due to fouling.",
+      "effects": {
+        "thermal_efficiency_mult": 0.65,
+        "fuel_cost_mult": 1.35,
+        "health_drain_per_hr": 1.2
+      },
+      "mitigation_action": "DISPATCH_MAINTENANCE"
+    },
+    {
+      "id": 2,
+      "code": "EVT_VALVE_STUCK",
+      "name": "Control Valve Actuator Stuck",
+      "severity": "WARNING",
+      "target_units": ["V-101", "V-103"],
+      "base_probability_per_hr": 0.03,
+      "health_trigger_below_pct": 50.0,
+      "duration_hours_min": 2.0,
+      "duration_hours_max": 6.0,
+      "can_chain_to": ["EVT_PIPE_LEAK"],
+      "log_message": "[ALERT] Valve actuator jammed. Manual control unresponsive.",
+      "effects": {
+        "lock_actuator": true,
+        "health_drain_per_hr": 2.0
+      },
+      "mitigation_action": "DISPATCH_MAINTENANCE"
+    },
+    {
+      "id": 3,
+      "code": "EVT_COOLING_DROP",
+      "name": "Cooling Water Pressure Drop",
+      "severity": "CRITICAL",
+      "target_units": ["C-101"],
+      "base_probability_per_hr": 0.022,
+      "health_trigger_below_pct": 75.0,
+      "duration_hours_min": 1.5,
+      "duration_hours_max": 5.0,
+      "can_chain_to": ["EVT_PIPE_LEAK"],
+      "log_message": "[CRITICAL] C-101 Overhead Condenser cooling loss! Column pressure rising.",
+      "effects": {
+        "cooling_capacity_mult": 0.45,
+        "pressure_rise_bar_per_hr": 0.55,
+        "flare_load_mult": 2.2
+      },
+      "mitigation_action": "ENGAGE_BACKUP_PUMP"
+    },
+    {
+      "id": 4,
+      "code": "EVT_HEAVY_SOUR_SLUG",
+      "name": "Heavy Sour Crude Feedstock Slug",
+      "severity": "WARNING",
+      "target_units": ["T-101"],
+      "base_probability_per_hr": 0.02,
+      "health_trigger_below_pct": 100.0,
+      "duration_hours_min": 6.0,
+      "duration_hours_max": 14.0,
+      "can_chain_to": ["EVT_HEX_FOULING", "EVT_PIPE_LEAK"],
+      "log_message": "[ALERT] Heavy sour crude detected in T-101. Adjust furnace temperature.",
+      "effects": {
+        "api_gravity_delta": -7.5,
+        "sulfur_wt_pct_delta": 1.4,
+        "corrosion_rate_mult": 2.0
+      },
+      "mitigation_action": "ADJUST_FURNACE_TEMP"
+    },
+    {
+      "id": 5,
+      "code": "EVT_FURNACE_COKING",
+      "name": "Furnace Tube Coking",
+      "severity": "CRITICAL",
+      "target_units": ["F-101"],
+      "base_probability_per_hr": 0.018,
+      "health_trigger_below_pct": 70.0,
+      "duration_hours_min": 3.0,
+      "duration_hours_max": 8.0,
+      "can_chain_to": [],
+      "log_message": "[CRITICAL] F-101 Furnace hotspot detected! High tube coking risk.",
+      "effects": {
+        "temp_spike_c": 26.0,
+        "pressure_drop_bar": 0.75,
+        "health_drain_per_hr": 4.8
+      },
+      "mitigation_action": "REDUCE_TEMP_AND_DECOKE"
+    },
+    {
+      "id": 6,
+      "code": "EVT_PUMP_CAVITATION",
+      "name": "Transfer Pump Cavitation",
+      "severity": "WARNING",
+      "target_units": ["P-101A", "P-102", "P-103"],
+      "base_probability_per_hr": 0.025,
+      "health_trigger_below_pct": 65.0,
+      "duration_hours_min": 1.5,
+      "duration_hours_max": 4.5,
+      "can_chain_to": [],
+      "log_message": "[ALERT] Severe vibration and cavitation detected in transfer pump.",
+      "effects": {
+        "flow_oscillation_pct": 35.0,
+        "health_drain_per_hr": 5.5
+      },
+      "mitigation_action": "ENGAGE_BACKUP_PUMP"
+    },
+    {
+      "id": 7,
+      "code": "EVT_PIPE_LEAK",
+      "name": "High-Pressure Pipe Seal Leak",
+      "severity": "CRITICAL",
+      "target_units": ["ADU-101", "F-101"],
+      "base_probability_per_hr": 0.018,
+      "health_trigger_below_pct": 60.0,
+      "duration_hours_min": 2.0,
+      "duration_hours_max": 5.0,
+      "can_chain_to": [],
+      "log_message": "[CRITICAL] Hydrocarbon vapor leak detected! HSE score dropping rapidly.",
+      "effects": {
+        "pressure_loss_bar": 0.5,
+        "hse_drain_per_hr": 4.5,
+        "yield_loss_pct": 10.0
+      },
+      "mitigation_action": "DISPATCH_MAINTENANCE"
+    },
+    {
+      "id": 8,
+      "code": "EVT_GRID_POWER_DIP",
+      "name": "External Grid Power Dip",
+      "severity": "CRITICAL",
+      "target_units": ["GLOBAL"],
+      "base_probability_per_hr": 0.012,
+      "health_trigger_below_pct": 100.0,
+      "duration_hours_min": 2.0,
+      "duration_hours_max": 5.0,
+      "can_chain_to": ["EVT_COOLING_DROP"],
+      "log_message": "[CRITICAL] External grid failure! Backup generator active (75% power cap).",
+      "effects": {
+        "max_power_cap_pct": 75.0
+      },
+      "mitigation_action": "LOAD_SHEDDING"
+    },
+    {
+      "id": 9,
+      "code": "EVT_SENSOR_DRIFT",
+      "name": "Telemetry Sensor Drift",
+      "severity": "WARNING",
+      "target_units": ["ADU-101", "F-101", "C-101"],
+      "base_probability_per_hr": 0.025,
+      "health_trigger_below_pct": 80.0,
+      "duration_hours_min": 4.0,
+      "duration_hours_max": 10.0,
+      "can_chain_to": [],
+      "log_message": "[ALERT] Telemetry discrepancy suspected. Cross-check adjacent unit sensors.",
+      "effects": {
+        "sensor_temp_offset_c": -22.0,
+        "sensor_pressure_offset_bar": -0.6
+      },
+      "mitigation_action": "CALIBRATE_SENSOR"
+    },
+    {
+      "id": 10,
+      "code": "EVT_TANKER_DELAY",
+      "name": "Port Tanker Loading Delay",
+      "severity": "WARNING",
+      "target_units": ["T-203", "T-204"],
+      "base_probability_per_hr": 0.018,
+      "health_trigger_below_pct": 100.0,
+      "duration_hours_min": 6.0,
+      "duration_hours_max": 12.0,
+      "can_chain_to": [],
+      "log_message": "[ALERT] Port weather delay! Outbound product tank dispatch suspended.",
+      "effects": {
+        "outbound_dispatch_mult": 0.0
+      },
+      "mitigation_action": "REDUCE_FEED_RATE"
+    }
+  ]
+}

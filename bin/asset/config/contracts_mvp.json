@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "contracts": [
+    {
+      "id": 104,
+      "code": "CNT-104",
+      "client": "TransPacific Logistics",
+      "product": "DIESEL",
+      "source_tank_id": "T-204",
+      "target_bbl": 5000.0,
+      "initial_delivered_bbl": 2500.0,
+      "duration_hours": 24.0,
+      "reward_usd": 240000.0,
+      "penalty_usd": 75000.0,
+      "min_quality_pct": 95.0,
+      "min_hse_score": 80.0
+    },
+    {
+      "id": 105,
+      "code": "CNT-105",
+      "client": "AeroJet International",
+      "product": "AVTUR",
+      "source_tank_id": "T-203",
+      "target_bbl": 4500.0,
+      "initial_delivered_bbl": 0.0,
+      "duration_hours": 36.0,
+      "reward_usd": 360000.0,
+      "penalty_usd": 110000.0,
+      "min_quality_pct": 97.5,
+      "min_hse_score": 85.0
+    },
+    {
+      "id": 106,
+      "code": "CNT-106",
+      "client": "MetroGas Utilities",
+      "product": "LPG",
+      "source_tank_id": "T-201",
+      "target_bbl": 3200.0,
+      "initial_delivered_bbl": 0.0,
+      "duration_hours": 34.0,
+      "reward_usd": 235000.0,
+      "penalty_usd": 65000.0,
+      "min_quality_pct": 94.0,
+      "min_hse_score": 80.0
+    },
+    {
+      "id": 107,
+      "code": "CNT-107",
+      "client": "PolyChem Petrochemicals",
+      "product": "NAPHTHA",
+      "source_tank_id": "T-202",
+      "target_bbl": 6000.0,
+      "initial_delivered_bbl": 0.0,
+      "duration_hours": 48.0,
+      "reward_usd": 380000.0,
+      "penalty_usd": 115000.0,
+      "min_quality_pct": 96.0,
+      "min_hse_score": 82.0
+    },
+    {
+      "id": 108,
+      "code": "CNT-108",
+      "client": "Oceanic Bunker Corp",
+      "product": "RESIDUE",
+      "source_tank_id": "T-205",
+      "target_bbl": 7500.0,
+      "initial_delivered_bbl": 0.0,
+      "duration_hours": 54.0,
+      "reward_usd": 420000.0,
+      "penalty_usd": 130000.0,
+      "min_quality_pct": 93.0,
+      "min_hse_score": 82.0
+    }
+  ]
+}
