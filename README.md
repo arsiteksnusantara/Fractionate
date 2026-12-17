@@ -6,6 +6,8 @@
 
 **FRACTIONATE: Refinery Operations** is a real-time SCADA process control and refinery management simulation built natively for Windows. Step into the control room of an Atmospheric Distillation Unit (ADU), balance complex thermodynamics under tight economic contracts, and keep a 16-unit hydrocarbon plant from spiraling into a catastrophic overpressure event.
 
+<img width="955" height="506" alt="image" src="https://github.com/user-attachments/assets/794a54f2-1518-44e6-ab26-753f89b9a9d1" />
+
 ---
 
 ## Key Features
